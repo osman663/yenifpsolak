@@ -11,10 +11,10 @@ jobs:
           java-version: '21'
           distribution: 'temurin'
       - name: unzip
-        run: unzip -q yenifpsolak-fixed.zip
+        run: unzip -q "*.zip"
       - name: build
         working-directory: yenifpsolak
-        run: chmod +x gradlew && ./gradlew build
+        run: chmod +run: unzip -q "*.zip"x gradlew && ./gradlew build
       - uses: actions/upload-artifact@v4
         with:
           name: jar
